@@ -77,6 +77,13 @@ GitHub: [https://github.com/nokiadatagathering](https://github.com/nokiadatagath
 
 Website: [https://www.microsoftdatagathering.net/](https://www.microsoftdatagathering.net/)
 
+### Nonprofit Forms
+Simple, spam-free enquiry, volunteer and beneficiary forms for nonprofits. No CAPTCHA, no outside trackers. Free WordPress plugin made for Indian NGOs (GPL-2.0). Started by Santosh at Impact Connect.
+
+GitHub: [https://github.com/impact-connect-in/nonprofit-forms-wp](https://github.com/impact-connect-in/nonprofit-forms-wp)
+
+Website: [https://impact-connect.in](https://impact-connect.in)
+
 ### Open Data Kit
 “Open Data Kit (ODK) is a free and open-source set of tools which help organizations author, field, and manage mobile data collection solutions” [(source)](https://opendatakit.org/).
 
@@ -201,6 +208,13 @@ GitHub: [https://github.com/SmartElect/SmartElect](https://github.com/SmartElect
 Website: [http://smartelect.com/](http://smartelect.com/)
 
 ## <a name="voice-services"></a>Voice services
+### Galpu Voice Finder
+Ask by voice, in your language: hear the best grants and fellowships for your nonprofit. Free prototype (MIT). Started by Santosh at Impact Connect.
+
+GitHub: [https://github.com/impact-connect-in/galpu-voice-finder](https://github.com/impact-connect-in/galpu-voice-finder)
+
+Website: [https://impact-connect.in](https://impact-connect.in)
+
 ### Verboice
 “Verboice is a free and open-source tool that makes it easy for anyone to create and run applications that interact via voice, allowing your users to listen and record messages in their own language and dialect or answer questions with a phone keypad” [(source)](http://instedd.org/technologies/verboice/).
 
