@@ -77,6 +77,13 @@ GitHub: [https://github.com/nokiadatagathering](https://github.com/nokiadatagath
 
 Website: [https://www.microsoftdatagathering.net/](https://www.microsoftdatagathering.net/)
 
+### Nonprofit Forms
+Simple, spam-free enquiry, volunteer and beneficiary forms for nonprofits. No CAPTCHA, no outside trackers. Free WordPress plugin made for Indian NGOs (GPL-2.0). Started by Santosh at Impact Connect.
+
+GitHub: [https://github.com/impact-connect-in/nonprofit-forms-wp](https://github.com/impact-connect-in/nonprofit-forms-wp)
+
+Website: [https://impact-connect.in](https://impact-connect.in)
+
 ### Open Data Kit
 “Open Data Kit (ODK) is a free and open-source set of tools which help organizations author, field, and manage mobile data collection solutions” [(source)](https://opendatakit.org/).
 
