@@ -246,6 +246,13 @@ Google Code: [https://code.google.com/p/openemis/](https://code.google.com/p/ope
 
 Website: [https://www.openemis.org/](https://www.openemis.org/)
 
+#### Open Intern Portal
+Free internship portal for nonprofits, colleges and schools: interns apply and log daily work, colleges review, and admins issue certificates. Runs as a WordPress plugin or a standalone page (MIT). Started by Santosh at Impact Connect.
+
+GitHub: [https://github.com/impact-connect-in/open-intern-portal](https://github.com/impact-connect-in/open-intern-portal)
+
+Website: [https://impact-connect.in](https://impact-connect.in)
+
 #### Tangerine
 “An app for assessing math and reading skills, designed for tablets but works everywhere” [(source)](https://github.com/Tangerine-Community/Tangerine/tree/develop).
 
