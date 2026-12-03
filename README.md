@@ -201,6 +201,13 @@ GitHub: [https://github.com/SmartElect/SmartElect](https://github.com/SmartElect
 Website: [http://smartelect.com/](http://smartelect.com/)
 
 ## <a name="voice-services"></a>Voice services
+### Galpu Voice Finder
+Ask by voice, in your language: hear the best grants and fellowships for your nonprofit. Free prototype (MIT). Started by Santosh at Impact Connect.
+
+GitHub: [https://github.com/impact-connect-in/galpu-voice-finder](https://github.com/impact-connect-in/galpu-voice-finder)
+
+Website: [https://impact-connect.in](https://impact-connect.in)
+
 ### Verboice
 “Verboice is a free and open-source tool that makes it easy for anyone to create and run applications that interact via voice, allowing your users to listen and record messages in their own language and dialect or answer questions with a phone keypad” [(source)](http://instedd.org/technologies/verboice/).
 
